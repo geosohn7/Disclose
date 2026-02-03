@@ -1,0 +1,80 @@
+{
+    "episode_id": "ep1",
+    "title": "audit_office_leak",
+    "suspects": {
+        "deputy": {
+            "name": "Deputy Manager",
+            "traits": [
+                "check_watch_often",
+                "nervous_tic_cube",
+                "routine_obsessed"
+            ],
+            "manual_facts": {
+                "routine": "Always checks watch at 2 PM sharp.",
+                "habit": "Plays with a cube when nervous.",
+                "alibi": "Claims to be in the meeting room."
+            }
+        },
+        "chief_engineer": {
+            "name": "Chief Engineer",
+            "traits": [
+                "hates_coffee",
+                "sweats_profusely",
+                "missing_records"
+            ],
+            "manual_facts": {
+                "drink": "Never drinks coffee, only tea.",
+                "condition": "Hyperhidrosis (excessive sweating).",
+                "alibi": "Server room maintenance."
+            }
+        },
+        "team_lead": {
+            "name": "Team Lead",
+            "traits": [
+                "forest_scent",
+                "muddy_shoes",
+                "laptop_seized"
+            ],
+            "manual_facts": {
+                "scent": "Uses strong pine-scented cologne.",
+                "activity": "Went hiking the previous day.",
+                "alibi": "Working at personal desk."
+            }
+        }
+    },
+    "pages": [
+        {
+            "page_id": "p1_tutorial",
+            "content": "The Deputy Manager was calm and collected during the interview. He sat still, looking directly at me.",
+            "contradictions": [
+                {
+                    "id": "c1_deputy_demeanor",
+                    "target_text": "calm and collected",
+                    "corrected_text": "nervous and checking watch",
+                    "clue_id": "deputy_habit",
+                    "success_message": "Correct! He was actually glancing at his watch every minute."
+                }
+            ]
+        },
+        {
+            "page_id": "p2_engineer",
+            "content": "I saw the Chief Engineer drinking a hot coffee near the server room. He looked perfectly dry despite the heat.",
+            "contradictions": [
+                {
+                    "id": "c2_engineer_drink",
+                    "target_text": "drinking a hot coffee",
+                    "corrected_text": "drinking tea",
+                    "clue_id": "engineer_preference",
+                    "success_message": "Right. He hates coffee."
+                },
+                {
+                    "id": "c3_engineer_sweat",
+                    "target_text": "looked perfectly dry",
+                    "corrected_text": "sweating profusely",
+                    "clue_id": "engineer_condition",
+                    "success_message": "Impossible. He suffers from hyperhidrosis."
+                }
+            ]
+        }
+    ]
+}
